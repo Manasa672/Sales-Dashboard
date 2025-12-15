@@ -1,5 +1,6 @@
 ### 🔗 Dashboard Preview  
 https://www.linkedin.com/posts/your-profile_dashboard-post-link
+
 🍕 Pizza Sales Dashboard (SQL Server + Excel)
 Project Summary
 
@@ -34,3 +35,4 @@ Execute SQL queries in SQL Server
 Export query results to Excel
 
 Refresh pivot tables and dashboard visuals
+
